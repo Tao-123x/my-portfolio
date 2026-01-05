@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>软件工程师个人作品集 | Software Engineer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: #f5f5f7; /* Off-white background */
+            color: #1d1d1f; /* Dark grey text */
+        }
+        .card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="p-8">
+    <div class="max-w-6xl mx-auto grid gap-6 md:grid-cols-3 lg:grid-cols-4">
+        <!-- Profile Card -->
+        <div class="card p-6 col-span-full md:col-span-1 flex items-center justify-center flex-col">
+            <img src="avatar.png" alt="Profile Photo" class="rounded-full w-24 h-24 mb-4">
+            <h1 class="text-2xl font-semibold">桃</h1>
+            <p class="text-gray-600">全栈开发工程师 | Full-Stack Developer</p>
+        </div>
+
+        <!-- Bio Card -->
+        <div class="card p-6 col-span-full md:col-span-2 flex items-center justify-center">
+            <p class="text-lg text-center">为您定制网站、小程序及毕业设计，满足您的各类开发需求。<br>Building custom websites, mini-programs, and graduation projects to meet all your development needs.</p>
+        </div>
+
+        <!-- Tech Stack -->
+        <div class="card p-6 col-span-full md:col-span-2 lg:col-span-2">
+            <h2 class="text-xl font-semibold mb-4">技术栈 | Tech Stack</h2>
+            <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                <span class="text-gray-800 text-lg">HTML</span>
+                <span class="text-gray-800 text-lg">CSS</span>
+                <span class="text-gray-800 text-lg">JavaScript</span>
+                <span class="text-gray-800 text-lg">Python</span>
+            </div>
+        </div>
+
+        <!-- Services -->
+        <div class="card p-6 col-span-full md:col-span-1">
+            <h2 class="text-xl font-semibold mb-4">服务 | Services</h2>
+            <ul class="list-disc list-inside space-y-2">
+                <li>网站开发 | Web Development</li>
+                <li>自动化 | Automation</li>
+                <li>咨询 | Consulting</li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="card p-6 col-span-full md:col-span-1 lg:col-span-1 flex items-center justify-center">
+            <a href="mailto:taojiacheng38@gmail.com" class="bg-black text-white px-6 py-3 rounded-md font-semibold hover:bg-gray-800 transition-colors">Email Me</a>
+        </div>
+    </div>
+</body>
+</html>
